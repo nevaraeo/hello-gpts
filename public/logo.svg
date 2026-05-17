@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="#6320EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="50" cy="50" r="45.5" pathLength="100" stroke-dasharray="46 4 46 4" transform="rotate(-14 50 50)"/>
+  <circle cx="50" cy="50" r="38.5" pathLength="100" stroke-dasharray="44 6 44 6" transform="rotate(30 50 50)"/>
+  <path transform="rotate(0 50 50)" d="M50 47 C45 41 42 32 46 24 A6.5 6.5 0 0 1 54 24 C58 32 55 41 50 47 Z"/>
+  <path transform="rotate(45 50 50)" d="M50 47 C45 41 42 32 46 24 A6.5 6.5 0 0 1 54 24 C58 32 55 41 50 47 Z"/>
+  <path transform="rotate(90 50 50)" d="M50 47 C45 41 42 32 46 24 A6.5 6.5 0 0 1 54 24 C58 32 55 41 50 47 Z"/>
+  <path transform="rotate(135 50 50)" d="M50 47 C45 41 42 32 46 24 A6.5 6.5 0 0 1 54 24 C58 32 55 41 50 47 Z"/>
+  <path transform="rotate(180 50 50)" d="M50 47 C45 41 42 32 46 24 A6.5 6.5 0 0 1 54 24 C58 32 55 41 50 47 Z"/>
+  <path transform="rotate(225 50 50)" d="M50 47 C45 41 42 32 46 24 A6.5 6.5 0 0 1 54 24 C58 32 55 41 50 47 Z"/>
+  <path transform="rotate(270 50 50)" d="M50 47 C45 41 42 32 46 24 A6.5 6.5 0 0 1 54 24 C58 32 55 41 50 47 Z"/>
+  <path transform="rotate(315 50 50)" d="M50 47 C45 41 42 32 46 24 A6.5 6.5 0 0 1 54 24 C58 32 55 41 50 47 Z"/>
+  <path d="M50 40 L60 50 L50 60 L40 50 Z"/>
+  <path d="M50 46 L54 50 L50 54 L46 50 Z"/>
+</svg>

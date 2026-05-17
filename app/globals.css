@@ -1,0 +1,374 @@
+@import "tailwindcss";
+
+/* ============================================================
+   HELLO GPT AI — Design System
+   AI 风格：蓝紫渐变 / 深色科技感 / 玻璃拟态 / 网格 / 发光
+   ============================================================ */
+
+:root {
+  /* Surfaces */
+  --bg: #06060f;
+  --bg-2: #0a0a18;
+  --bg-3: #0d0b1f;
+  --surface: rgba(255, 255, 255, 0.035);
+  --surface-2: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  /* Brand */
+  --blue: #3b82f6;
+  --indigo: #6366f1;
+  --violet: #8b5cf6;
+  --purple: #a855f7;
+  --cyan: #22d3ee;
+  --pink: #d946ef;
+
+  /* Text */
+  --text: #ededf6;
+  --text-muted: #9c9cb6;
+  --text-dim: #6c6c85;
+
+  /* Gradients */
+  --grad-primary: linear-gradient(135deg, #3b82f6 0%, #6366f1 38%, #8b5cf6 68%, #a855f7 100%);
+  --grad-soft: linear-gradient(135deg, rgba(59, 130, 246, 0.18), rgba(168, 85, 247, 0.18));
+  --grad-text: linear-gradient(110deg, #7cc4ff 0%, #a78bfa 45%, #e879f9 100%);
+
+  /* Radii */
+  --r-sm: 12px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-xl: 30px;
+
+  /* Shadow / glow */
+  --glow-violet: 0 0 60px rgba(139, 92, 246, 0.35);
+  --glow-blue: 0 0 60px rgba(59, 130, 246, 0.3);
+  --shadow-card: 0 24px 60px -24px rgba(0, 0, 0, 0.7);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-2: var(--bg-2);
+  --color-surface: var(--surface);
+  --color-border-1: var(--border);
+  --color-blue: var(--blue);
+  --color-indigo: var(--indigo);
+  --color-violet: var(--violet);
+  --color-purple: var(--purple);
+  --color-cyan: var(--cyan);
+  --color-ink: var(--text);
+  --color-muted: var(--text-muted);
+  --color-dim: var(--text-dim);
+  --font-sans: var(--font-inter), "PingFang SC", "Microsoft YaHei",
+    "Source Han Sans SC", "Noto Sans SC", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  margin: 0;
+  overflow-x: hidden;
+  line-height: 1.65;
+}
+
+::selection {
+  background: rgba(139, 92, 246, 0.4);
+  color: #fff;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--indigo), var(--violet));
+  border-radius: 999px;
+}
+
+/* ===================== Layout helpers ===================== */
+.container-x {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+.section {
+  position: relative;
+  padding-block: clamp(64px, 9vw, 132px);
+}
+
+/* ===================== Backgrounds ===================== */
+.app-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(900px 600px at 12% -5%, rgba(59, 130, 246, 0.16), transparent 60%),
+    radial-gradient(820px 620px at 92% 8%, rgba(168, 85, 247, 0.16), transparent 60%),
+    radial-gradient(700px 700px at 50% 110%, rgba(99, 102, 241, 0.14), transparent 60%),
+    var(--bg);
+}
+
+.grid-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 30%, transparent 75%);
+  pointer-events: none;
+}
+
+.glow-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.55;
+  pointer-events: none;
+  z-index: 0;
+}
+.glow-orb.blue {
+  background: radial-gradient(circle, var(--blue), transparent 70%);
+}
+.glow-orb.violet {
+  background: radial-gradient(circle, var(--violet), transparent 70%);
+}
+.glow-orb.cyan {
+  background: radial-gradient(circle, var(--cyan), transparent 70%);
+}
+
+/* ===================== Glass / cards ===================== */
+.glass {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: var(--shadow-card);
+  position: relative;
+  overflow: hidden;
+}
+.glass::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(140deg, rgba(255, 255, 255, 0.22), transparent 40%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.glass-hover {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease, box-shadow 0.35s ease;
+}
+.glass-hover:hover {
+  transform: translateY(-6px);
+  border-color: var(--border-strong);
+  box-shadow: 0 30px 70px -28px rgba(99, 102, 241, 0.55);
+}
+
+/* ===================== Typography ===================== */
+.text-gradient {
+  background: var(--grad-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+/* 图标改用真实图标库（Lucide 描边 / FA 填充）。
+   在渐变文字容器内，仅回退为品牌纯色，避免 color:transparent 把图标裁成透明；
+   不强制 fill，以免把 Lucide 线性图标填充成实心。 */
+.text-gradient > svg,
+.icon-grad > svg {
+  color: #a78bfa;
+  -webkit-text-fill-color: #a78bfa;
+}
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+h1, h2, h3, h4 {
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  margin: 0;
+}
+.h-display {
+  font-size: clamp(2.4rem, 5.4vw, 4.4rem);
+  font-weight: 800;
+}
+.h-section {
+  font-size: clamp(1.9rem, 3.6vw, 3rem);
+  font-weight: 800;
+}
+.lead {
+  font-size: clamp(1rem, 1.3vw, 1.18rem);
+  color: var(--text-muted);
+  max-width: 60ch;
+}
+
+/* ===================== Pills / badges ===================== */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 16px;
+  font-size: 13px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  backdrop-filter: blur(10px);
+}
+.pill-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 10px var(--cyan);
+}
+
+/* ===================== Buttons ===================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 13px 26px;
+  border-radius: 999px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.2s ease, box-shadow 0.3s ease, background 0.3s ease;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.btn-primary {
+  background: var(--grad-primary);
+  color: #fff;
+  box-shadow: 0 14px 36px -12px rgba(124, 92, 246, 0.7);
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 46px -12px rgba(124, 92, 246, 0.85);
+}
+.btn-ghost {
+  background: var(--surface-2);
+  color: var(--text);
+  border-color: var(--border);
+  backdrop-filter: blur(10px);
+}
+.btn-ghost:hover {
+  border-color: var(--border-strong);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+/* ===================== Misc ===================== */
+.divider-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-strong), transparent);
+}
+.gradient-ring {
+  background:
+    linear-gradient(var(--bg-2), var(--bg-2)) padding-box,
+    var(--grad-primary) border-box;
+  border: 1px solid transparent;
+}
+
+/* ===================== Animations ===================== */
+@keyframes floaty {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 0.85; }
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(26px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+.animate-float { animation: floaty 6s ease-in-out infinite; }
+.animate-pulse-glow { animation: pulseGlow 5s ease-in-out infinite; }
+.reveal {
+  animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.reveal-2 { animation-delay: 0.12s; }
+.reveal-3 { animation-delay: 0.24s; }
+.reveal-4 { animation-delay: 0.36s; }
+
+.shimmer-text {
+  background: linear-gradient(90deg, var(--text-dim) 30%, #fff 50%, var(--text-dim) 70%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 4s linear infinite;
+}
+.cursor-blink::after {
+  content: "▍";
+  color: var(--violet);
+  animation: blink 1.1s steps(1) infinite;
+  margin-left: 2px;
+}
+
+/* ===================== Responsive grids ===================== */
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.split {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 56px;
+  align-items: center;
+}
+.cluster { display: flex; flex-wrap: wrap; gap: 14px; }
+
+@media (max-width: 960px) {
+  .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .split { grid-template-columns: 1fr; gap: 40px; }
+}
+@media (max-width: 600px) {
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .section { padding-block: 56px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
