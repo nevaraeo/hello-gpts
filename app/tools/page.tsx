@@ -16,7 +16,7 @@ import { Icon, type IconName } from "@/components/icons";
 export const metadata: Metadata = {
   title: "AI 工具箱 — 写作 · 营销 · 办公自动化",
   description:
-    "HELLO GPT AI 提供 AI 写作、AI 营销文案、AI 办公助手、AI 智能客服、AI 翻译润色与 AI 自动化流程等工具，无需技术背景，一个平台覆盖全部高频场景。",
+    "HELLO GPT 提供 AI 写作、AI 营销文案、AI 办公助手、AI 智能客服、AI 翻译润色与 AI 自动化流程等工具，无需技术背景，一个平台覆盖全部高频场景。",
   alternates: { canonical: "/tools" },
 };
 
@@ -82,7 +82,7 @@ export default function ToolsPage() {
             一套工具，<span className="text-gradient">搞定所有 AI 活儿</span>
           </h1>
           <p className="lead" style={{ marginTop: 20, marginInline: "auto" }}>
-            写作、营销、办公、客服、翻译、自动化——HELLO GPT AI 把最常用的 AI 能力
+            写作、营销、办公、客服、翻译、自动化——HELLO GPT 把最常用的 AI 能力
             做成开箱即用的工具，零门槛，立刻上手。
           </p>
           <div className="cluster" style={{ justifyContent: "center", marginTop: 32 }}>

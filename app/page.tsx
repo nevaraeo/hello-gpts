@@ -54,7 +54,7 @@ const testimonials = [
 ];
 
 const faqs = [
-  { q: "我没有任何技术背景，能用得起来吗？", a: "完全可以。HELLO GPT AI 主打“会打字就会用”，所有功能都用大白话交互，并提供丰富的场景模板，几分钟即可完成第一个任务。" },
+  { q: "我没有任何技术背景，能用得起来吗？", a: "完全可以。HELLO GPT 主打“会打字就会用”，所有功能都用大白话交互，并提供丰富的场景模板，几分钟即可完成第一个任务。" },
   { q: "适合个人还是企业？", a: "两者都适合。个人有免费与专业版，企业有团队协作、品牌话术库、权限管理与私有化部署等能力，可随规模平滑升级。" },
   { q: "支持哪些场景？", a: "AI 写作、营销文案、办公助手、智能客服、翻译润色与自动化流程，覆盖内容生产到日常办公的高频场景。" },
   { q: "数据安全如何保障？", a: "全链路加密传输与存储，支持企业级权限管理与合规要求，企业版可申请数据隔离与私有化部署方案。" },
@@ -71,25 +71,24 @@ export default function Home() {
           <div className="reveal">
             <span className="pill">
               <span className="pill-dot" />
-              新一代智能 AI 服务平台
+              HELLO GPT · 新一代智能 AI 服务平台
             </span>
             <h1 className="h-display" style={{ marginTop: 22 }}>
-              <span
-                style={{
-                  display: "block",
-                  fontSize: "0.4em",
-                  fontWeight: 700,
-                  letterSpacing: "0.14em",
-                  color: "var(--text-muted)",
-                  marginBottom: 12,
-                }}
-              >
-                HELLO GPT AI
-              </span>
-              让每个人都能轻松<span className="text-gradient"> 用上 AI</span>
+              HELLO GPT <span className="text-gradient">官网</span>
             </h1>
+            <p
+              style={{
+                fontSize: "clamp(1.4rem, 2.6vw, 2.1rem)",
+                fontWeight: 800,
+                lineHeight: 1.2,
+                letterSpacing: "-0.01em",
+                marginTop: 16,
+              }}
+            >
+              让每个人都能轻松<span className="text-gradient"> 用上 AI</span>
+            </p>
             <p className="lead" style={{ marginTop: 22 }}>
-              HELLO GPT AI 把 GPT 与各类 AI 工具装进一个简单好用的平台。
+              HELLO GPT 把 GPT 与各类 AI 工具装进一个简单好用的平台。
               无需技术背景，几分钟上手 AI 写作、营销、办公自动化与企业解决方案——
               效率更高，成本更低。
             </p>
@@ -141,7 +140,7 @@ export default function Home() {
         <SectionHeading
           eyebrow="核心能力"
           title={<>一个平台，<span className="text-gradient">覆盖全部高频场景</span></>}
-          subtitle="无需在多个工具间来回切换。从内容创作到日常办公，HELLO GPT AI 帮你一站式搞定。"
+          subtitle="无需在多个工具间来回切换。从内容创作到日常办公，HELLO GPT 帮你一站式搞定。"
         />
         <div className="grid-3">
           {capabilities.map((c) => (
@@ -189,7 +188,7 @@ export default function Home() {
           label="产品界面主视觉插图"
           ratio="16 / 8"
           imageSrc="/images/product-interface-hero.png"
-          imageAlt="HELLO GPT AI 深色产品界面预览，展示聊天助手、内容生成卡片、数据看板和自动化流程节点"
+          imageAlt="HELLO GPT 深色产品界面预览，展示聊天助手、内容生成卡片、数据看板和自动化流程节点"
         />
       </Section>
 

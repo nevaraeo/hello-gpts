@@ -13,7 +13,7 @@ import { Icon } from "@/components/icons";
 export const metadata: Metadata = {
   title: "价格 — 免费开始，按需升级",
   description:
-    "HELLO GPT AI 定价透明：个人永久免费版、专业版 ¥59/月、企业版按需定制。无需信用卡即可开始，随时取消。",
+    "HELLO GPT 定价透明：个人永久免费版、专业版 ¥59/月、企业版按需定制。无需信用卡即可开始，随时取消。",
   alternates: { canonical: "/pricing" },
 };
 

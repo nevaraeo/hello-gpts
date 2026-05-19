@@ -13,7 +13,7 @@ import { Icon } from "@/components/icons";
 export const metadata: Metadata = {
   title: "资源中心 — 教程 · 提示词 · 案例",
   description:
-    "HELLO GPT AI 资源中心：从零开始的 AI 使用教程、可直接套用的提示词库、真实案例研究与 AI 行业洞察，帮你把 AI 用得更好。",
+    "HELLO GPT 资源中心：从零开始的 AI 使用教程、可直接套用的提示词库、真实案例研究与 AI 行业洞察，帮你把 AI 用得更好。",
   alternates: { canonical: "/blog" },
 };
 
@@ -28,7 +28,7 @@ const categories = [
 const featured = {
   tag: "新手必读",
   title: "零基础 7 天：从不会用 AI 到每天靠它省 2 小时",
-  desc: "一份面向完全新手的实操路线图，带你用 HELLO GPT AI 把写作、办公与营销逐步交给 AI。",
+  desc: "一份面向完全新手的实操路线图，带你用 HELLO GPT 把写作、办公与营销逐步交给 AI。",
 };
 
 const posts = [
@@ -141,7 +141,7 @@ export default function BlogPage() {
           <div style={{ position: "relative", zIndex: 1, maxWidth: 600, margin: "0 auto" }}>
             <h2 className="h-section">每周一封，<span className="text-gradient">AI 提效干货</span></h2>
             <p className="lead" style={{ marginTop: 16, marginInline: "auto" }}>
-              订阅 HELLO GPT AI 周报，第一时间收到新教程、新模板与新功能。
+              订阅 HELLO GPT 周报，第一时间收到新教程、新模板与新功能。
             </p>
             <div
               className="cluster"

@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "HELLO GPT AI — 让每个人都能轻松用上 AI";
+export const alt = "HELLO GPT — 让每个人都能轻松用上 AI";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -39,7 +39,7 @@ export default function OgImage() {
               background: "linear-gradient(135deg,#3b82f6,#8b5cf6,#a855f7)",
             }}
           />
-          HELLO GPT AI
+          HELLO GPT
         </div>
 
         <div

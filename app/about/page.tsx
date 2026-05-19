@@ -15,7 +15,7 @@ import type { IconName } from "@/components/icons";
 export const metadata: Metadata = {
   title: "关于我们 — 使命与愿景",
   description:
-    "HELLO GPT AI 致力于消除 AI 使用门槛，让个人与企业都能用 AI 提升效率、释放创造力。了解我们的使命、愿景与价值观。",
+    "HELLO GPT 致力于消除 AI 使用门槛，让个人与企业都能用 AI 提升效率、释放创造力。了解我们的使命、愿景与价值观。",
   alternates: { canonical: "/about" },
 };
 
@@ -32,12 +32,12 @@ export default function AboutPage() {
       <section className="section grid-bg" style={{ paddingTop: 84, overflow: "hidden" }}>
         <GlowField />
         <div className="container-x" style={{ textAlign: "center", position: "relative", zIndex: 1, maxWidth: 820, marginInline: "auto" }}>
-          <span className="pill"><span className="pill-dot" />关于 HELLO GPT AI</span>
+          <span className="pill"><span className="pill-dot" />关于 HELLO GPT</span>
           <h1 className="h-display" style={{ marginTop: 22 }}>
             让 AI 成为<span className="text-gradient">每个人的超能力</span>
           </h1>
           <p className="lead" style={{ marginTop: 20, marginInline: "auto" }}>
-            我们相信，先进的 AI 不应只属于技术专家。HELLO GPT AI 存在的意义，
+            我们相信，先进的 AI 不应只属于技术专家。HELLO GPT 存在的意义，
             就是把强大的 AI 能力，变成人人都能轻松上手的日常工具。
           </p>
         </div>
@@ -83,7 +83,7 @@ export default function AboutPage() {
             </p>
             <p style={{ color: "var(--text-muted)", fontSize: 15.5, lineHeight: 1.9, marginTop: 14 }}>
               于是我们决定做一件事：把复杂全部收进后台，只把「说出需求 → 得到结果」
-              留给用户。这就是 HELLO GPT AI——一个为「非技术的你」而生的 AI 平台。
+              留给用户。这就是 HELLO GPT——一个为「非技术的你」而生的 AI 平台。
             </p>
           </div>
           <div className="reveal reveal-2">
@@ -91,7 +91,7 @@ export default function AboutPage() {
               label="团队 / 品牌故事插图"
               ratio="4 / 3"
               imageSrc="/images/about-brand-story.png"
-              imageAlt="HELLO GPT AI 品牌故事插图，展示围绕 AI 助手核心协作的抽象团队、信任标识和简化后的产品界面"
+              imageAlt="HELLO GPT 品牌故事插图，展示围绕 AI 助手核心协作的抽象团队、信任标识和简化后的产品界面"
             />
           </div>
         </div>

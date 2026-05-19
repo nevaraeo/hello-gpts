@@ -88,7 +88,7 @@ export function SiteFooter() {
                 <Logo size={34} />
               </span>
               <span style={{ fontWeight: 800 }}>
-                HELLO <span className="text-gradient">GPT AI</span>
+                HELLO <span className="text-gradient">GPT</span>
               </span>
             </Link>
             <p
@@ -155,7 +155,7 @@ export function SiteFooter() {
             fontSize: 13,
           }}
         >
-          <span>© 2026 HELLO GPT AI. 保留所有权利。</span>
+          <span>© 2026 HELLO GPT. 保留所有权利。</span>
           <span>让 AI 成为每个人的超能力 ✦ 中国 · 全球</span>
         </div>
       </div>

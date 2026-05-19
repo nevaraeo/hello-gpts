@@ -15,9 +15,9 @@ import { DownloadCTA } from "@/components/download-cta";
 import { Icon, type IconName } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: { absolute: "Hello Gpt桌面版下载 - Hello Gpt AI" },
+  title: { absolute: "Hello Gpt桌面版下载 - Hello Gpt" },
   description:
-    "免费下载 HELLO GPT AI 桌面客户端。支持 Windows 10/11、macOS（Apple 芯片与 Intel）与 Linux。全局快捷键唤起、划词翻译、本地优先更隐私，安装即用。",
+    "免费下载 HELLO GPT 桌面客户端。支持 Windows 10/11、macOS（Apple 芯片与 Intel）与 Linux。全局快捷键唤起、划词翻译、本地优先更隐私，安装即用。",
   alternates: { canonical: "/download" },
 };
 
@@ -78,7 +78,7 @@ export default function DownloadPage() {
             把 AI <span className="text-gradient">装进你的电脑</span>
           </h1>
           <p className="lead" style={{ marginTop: 20, marginInline: "auto" }}>
-            HELLO GPT AI 桌面版常驻系统、全局唤起、本地更隐私。无需技术背景，
+            HELLO GPT 桌面版常驻系统、全局唤起、本地更隐私。无需技术背景，
             下载即用，让 AI 真正融入你每天的工作流。
           </p>
           <div style={{ marginTop: 34 }}>
@@ -180,7 +180,7 @@ export default function DownloadPage() {
           label="桌面客户端主界面截图"
           ratio="16 / 9"
           imageSrc="/images/download-desktop-client.png"
-          imageAlt="HELLO GPT AI 桌面客户端预览，展示深色窗口、侧边栏、AI 助手工作区、快捷操作面板和本地历史卡片"
+          imageAlt="HELLO GPT 桌面客户端预览，展示深色窗口、侧边栏、AI 助手工作区、快捷操作面板和本地历史卡片"
         />
       </Section>
 

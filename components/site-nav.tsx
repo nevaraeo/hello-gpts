@@ -53,7 +53,7 @@ export function SiteNav() {
             <Logo size={34} />
           </span>
           <span style={{ fontWeight: 800, letterSpacing: "-0.02em" }}>
-            HELLO <span className="text-gradient">GPT AI</span>
+            HELLO <span className="text-gradient">GPT</span>
           </span>
         </Link>
 

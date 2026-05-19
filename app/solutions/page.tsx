@@ -17,7 +17,7 @@ import { Icon, type IconName } from "@/components/icons";
 export const metadata: Metadata = {
   title: "解决方案 — 个人 · 团队 · 企业 AI 提效",
   description:
-    "面向个人创作者、营销人员、电商卖家、企业团队与 AI 初学者的场景化 AI 解决方案。HELLO GPT AI 帮你提升效率、内容力、营销力与办公自动化水平。",
+    "面向个人创作者、营销人员、电商卖家、企业团队与 AI 初学者的场景化 AI 解决方案。HELLO GPT 帮你提升效率、内容力、营销力与办公自动化水平。",
   alternates: { canonical: "/solutions" },
 };
 
@@ -76,7 +76,7 @@ export default function SolutionsPage() {
             适合你的<span className="text-gradient"> AI 提效方案</span>
           </h1>
           <p className="lead" style={{ marginTop: 20, marginInline: "auto" }}>
-            从一个人到一支团队，HELLO GPT AI 针对不同角色提供贴合实际的落地方案，
+            从一个人到一支团队，HELLO GPT 针对不同角色提供贴合实际的落地方案，
             让 AI 真正为你的目标服务。
           </p>
           <div className="cluster" style={{ justifyContent: "center", marginTop: 32 }}>
@@ -111,7 +111,7 @@ export default function SolutionsPage() {
                 </div>
                 <div>
                   <div style={{ fontSize: 13, color: "var(--text-dim)", marginBottom: 14 }}>
-                    HELLO GPT AI 如何帮你
+                    HELLO GPT 如何帮你
                   </div>
                   <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
                     {s.gains.map((g) => (

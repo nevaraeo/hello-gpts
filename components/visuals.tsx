@@ -34,7 +34,7 @@ export function ChatMock() {
             color: "var(--text-dim)",
           }}
         >
-          HELLO GPT AI · 智能助手
+          HELLO GPT · 智能助手
         </span>
         <span
           className="pill"
