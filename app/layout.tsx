@@ -13,11 +13,11 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://hellogptai.com"),
   title: {
-    default: "HELLO GPT 官网 - 智能 AI 服务平台",
+    default: "HELLO GPT官网 - HELLO GPT下载 - 智能 AI 服务平台",
     template: "%s ｜ HELLO GPT",
   },
   description:
-    "HELLO GPT 官网。面向个人与企业的智能 AI 服务平台，无需技术背景，几分钟上手 AI 写作、营销文案、办公自动化、智能客服与企业解决方案，效率更高、成本更低。",
+    "HELLO GPT官网下载入口。面向个人与企业的智能 AI 服务平台，无需技术背景，几分钟上手 AI 写作、营销文案、办公自动化、智能客服与企业解决方案，效率更高、成本更低。",
   applicationName: "HELLO GPT",
   category: "technology",
   keywords: [

@@ -74,7 +74,7 @@ export default function Home() {
               HELLO GPT · 新一代智能 AI 服务平台
             </span>
             <h1 className="h-display" style={{ marginTop: 22 }}>
-              HELLO GPT <span className="text-gradient">官网</span>
+              HELLO GPT<span className="text-gradient">官网</span>
             </h1>
             <p
               style={{
